@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  ai-employee:
+    build: .
+    container_name: ai-employee-system
+    ports:
+      - "5000:5000"  # WhatsApp Connector
+      - "8000:8000"  # MCP Server
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./vault:/app/vault
+      - ./generated_images:/app/generated_images
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    networks:
+      - ai-employee-network
+
+  # Optional: Add a reverse proxy for SSL termination if needed
+  nginx:
+    image: nginx:alpine
+    container_name: ai-employee-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl  # If using SSL
+    depends_on:
+      - ai-employee
+    restart: unless-stopped
+    networks:
+      - ai-employee-network
+
+networks:
+  ai-employee-network:
+    driver: bridge

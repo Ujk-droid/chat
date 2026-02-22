@@ -1,0 +1,69 @@
+# Byte-compiled / Caching files
+__pycache__/
+*.py[cod]
+*$py.class
+# Images and Generated Content
+generated_images/
+Vault_Template/Needs_Action/Post_*.md
+Vault_Template/Approved/Post_*.md
+Vault_Template/Done/Post_*.md
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environments
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+*.pid
+
+# Secrets and credentials
+secrets/
+credentials/
+.vault/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+nul
+python
+credentials.json
+token.json
+
+# Sensitive Keys and Tokens
+*.key
+*.pem
+*.pub
+credentials.json
+token.json
+token.pickle
+.env
+
+zerohakathon/crediantial.json
+crediantial.json

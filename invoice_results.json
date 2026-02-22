@@ -1,0 +1,27 @@
+{
+  "invoices": [
+    {
+      "id": 10,
+      "name": "INV/2026/00004",
+      "client": "Nexus Dynamics",
+      "amount": 500.0,
+      "status": "Posted/Paid"
+    },
+    {
+      "id": 11,
+      "name": false,
+      "client": "Stellar Solutions",
+      "amount": 1200.0,
+      "status": "Draft"
+    },
+    {
+      "id": 12,
+      "name": false,
+      "client": "Vertex Interactive",
+      "amount": 1200.0,
+      "status": "Draft"
+    }
+  ],
+  "total_paid": 500.0,
+  "total_pending": 2400.0
+}
